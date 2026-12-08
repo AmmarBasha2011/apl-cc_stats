@@ -1,0 +1,20 @@
+{
+  "name": "cc_stats",
+  "package": "cc-stats",
+  "version": "1.0.0",
+  "title": "مكتبة cc_stats — مكتبة claude_code_stats للغة APL للغة APL",
+  "description": "مكتبة claude_code_stats للغة APL. كلمات عربية للغة APL تلف حزمة claude_code_stats.",
+  "entry": "cc_stats_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cc-stats"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cc_stats"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cc_stats"
+}
